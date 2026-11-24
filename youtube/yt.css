@@ -1,0 +1,16 @@
+/* YouTube page ads: feed, sidebar, masthead, overlays. */
+ytd-ad-slot-renderer,
+ytd-in-feed-ad-layout-renderer,
+ytd-banner-promo-renderer,
+ytd-promoted-sparkles-web-renderer,
+ytd-promoted-video-renderer,
+ytd-companion-slot-renderer,
+ytd-action-companion-ad-renderer,
+ytd-player-legacy-desktop-watch-ads-renderer,
+ytm-promoted-sparkles-web-renderer,
+#player-ads,
+#masthead-ad,
+.ytp-ad-overlay-container,
+.ytp-ad-overlay-slot {
+  display: none !important;
+}

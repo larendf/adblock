@@ -1,0 +1,31 @@
+# Generic CSS selectors for leftover ad slots. One selector per line.
+# Kept conservative on purpose: broad selectors like ".ad" break real sites.
+# After editing: node scripts/build-rules.mjs (regenerates cosmetic/cosmetic.css)
+
+# Google ads
+ins.adsbygoogle
+.adsbygoogle
+[id^="google_ads_iframe"]
+[id^="div-gpt-ad"]
+[data-google-query-id]
+iframe[src*="doubleclick.net"]
+iframe[src*="googlesyndication.com"]
+iframe[src*="amazon-adsystem.com"]
+
+# Native widgets
+[id^="taboola-"]
+.trc_rbox_container
+.OUTBRAIN
+.ob-widget
+.mgid-widget
+amp-ad
+amp-embed[type="taboola"]
+amp-embed[type="outbrain"]
+
+# Common generic ad containers
+.ad-banner
+.ad-slot
+.ad-container
+.advertisement
+[aria-label="Advertisement"]
+[data-ad-slot]

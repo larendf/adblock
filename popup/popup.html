@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Simple Ad Blocker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="global">
+    <div>
+      <div class="title">Ad blocking</div>
+      <div class="status" id="status">…</div>
+    </div>
+    <label class="switch" title="Toggle (Alt+Shift+A)">
+      <input type="checkbox" id="enabled" role="switch" aria-label="Ad blocking on/off">
+      <span class="track"><span class="thumb"></span></span>
+    </label>
+  </header>
+
+  <section class="site">
+    <div class="host" id="host">—</div>
+    <button id="siteBtn" type="button" disabled>Pause on this site</button>
+    <p class="hint" id="siteHint" hidden></p>
+    <button id="reloadBtn" type="button" class="link" hidden>Reload page to apply</button>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><span class="label">Blocked on this page</span><span class="num" id="page">—</span></div>
+    <div class="stat"><span class="label">Blocked in total</span><span class="num" id="total">0</span></div>
+    <div class="stat"><span class="label">YouTube ads skipped</span><span class="num" id="yt">0</span></div>
+  </section>
+
+  <footer>Shortcut: <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd></footer>
+  <script src="popup.js"></script>
+</body>
+</html>

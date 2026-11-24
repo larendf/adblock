@@ -1,0 +1,3074 @@
+[
+ {
+  "id": 1,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "doubleclick.net"
+   ]
+  }
+ },
+ {
+  "id": 2,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "googlesyndication.com"
+   ]
+  }
+ },
+ {
+  "id": 3,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "googleadservices.com"
+   ]
+  }
+ },
+ {
+  "id": 4,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "googletagservices.com"
+   ]
+  }
+ },
+ {
+  "id": 5,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adservice.google.com"
+   ]
+  }
+ },
+ {
+  "id": 6,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adsensecustomsearchads.com"
+   ]
+  }
+ },
+ {
+  "id": 7,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "2mdn.net"
+   ]
+  }
+ },
+ {
+  "id": 8,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adnxs.com"
+   ]
+  }
+ },
+ {
+  "id": 9,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adsrvr.org"
+   ]
+  }
+ },
+ {
+  "id": 10,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "advertising.com"
+   ]
+  }
+ },
+ {
+  "id": 11,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "rubiconproject.com"
+   ]
+  }
+ },
+ {
+  "id": 12,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "pubmatic.com"
+   ]
+  }
+ },
+ {
+  "id": 13,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "openx.net"
+   ]
+  }
+ },
+ {
+  "id": 14,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "casalemedia.com"
+   ]
+  }
+ },
+ {
+  "id": 15,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "indexww.com"
+   ]
+  }
+ },
+ {
+  "id": 16,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "amazon-adsystem.com"
+   ]
+  }
+ },
+ {
+  "id": 17,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "media.net"
+   ]
+  }
+ },
+ {
+  "id": 18,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "criteo.com"
+   ]
+  }
+ },
+ {
+  "id": 19,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "criteo.net"
+   ]
+  }
+ },
+ {
+  "id": 20,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "smartadserver.com"
+   ]
+  }
+ },
+ {
+  "id": 21,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "sharethrough.com"
+   ]
+  }
+ },
+ {
+  "id": 22,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "triplelift.com"
+   ]
+  }
+ },
+ {
+  "id": 23,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "3lift.com"
+   ]
+  }
+ },
+ {
+  "id": 24,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "33across.com"
+   ]
+  }
+ },
+ {
+  "id": 25,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "yieldmo.com"
+   ]
+  }
+ },
+ {
+  "id": 26,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "sovrn.com"
+   ]
+  }
+ },
+ {
+  "id": 27,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "lijit.com"
+   ]
+  }
+ },
+ {
+  "id": 28,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "gumgum.com"
+   ]
+  }
+ },
+ {
+  "id": 29,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "contextweb.com"
+   ]
+  }
+ },
+ {
+  "id": 30,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "districtm.io"
+   ]
+  }
+ },
+ {
+  "id": 31,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "improvedigital.com"
+   ]
+  }
+ },
+ {
+  "id": 32,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "onetag-sys.com"
+   ]
+  }
+ },
+ {
+  "id": 33,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "richaudience.com"
+   ]
+  }
+ },
+ {
+  "id": 34,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "seedtag.com"
+   ]
+  }
+ },
+ {
+  "id": 35,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "smilewanted.com"
+   ]
+  }
+ },
+ {
+  "id": 36,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "sonobi.com"
+   ]
+  }
+ },
+ {
+  "id": 37,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "emxdgt.com"
+   ]
+  }
+ },
+ {
+  "id": 38,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "bidswitch.net"
+   ]
+  }
+ },
+ {
+  "id": 39,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "bidr.io"
+   ]
+  }
+ },
+ {
+  "id": 40,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adform.net"
+   ]
+  }
+ },
+ {
+  "id": 41,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adition.com"
+   ]
+  }
+ },
+ {
+  "id": 42,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "yieldlab.net"
+   ]
+  }
+ },
+ {
+  "id": 43,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adhese.com"
+   ]
+  }
+ },
+ {
+  "id": 44,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "e-planning.net"
+   ]
+  }
+ },
+ {
+  "id": 45,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adkernel.com"
+   ]
+  }
+ },
+ {
+  "id": 46,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "admixer.net"
+   ]
+  }
+ },
+ {
+  "id": 47,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adtelligent.com"
+   ]
+  }
+ },
+ {
+  "id": 48,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "justpremium.com"
+   ]
+  }
+ },
+ {
+  "id": 49,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "kargo.com"
+   ]
+  }
+ },
+ {
+  "id": 50,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "nativo.com"
+   ]
+  }
+ },
+ {
+  "id": 51,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "ntv.io"
+   ]
+  }
+ },
+ {
+  "id": 52,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adtechus.com"
+   ]
+  }
+ },
+ {
+  "id": 53,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "ads.yahoo.com"
+   ]
+  }
+ },
+ {
+  "id": 54,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "yieldmanager.com"
+   ]
+  }
+ },
+ {
+  "id": 55,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "admeld.com"
+   ]
+  }
+ },
+ {
+  "id": 56,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adsonar.com"
+   ]
+  }
+ },
+ {
+  "id": 57,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "mathtag.com"
+   ]
+  }
+ },
+ {
+  "id": 58,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "mediamath.com"
+   ]
+  }
+ },
+ {
+  "id": 59,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "turn.com"
+   ]
+  }
+ },
+ {
+  "id": 60,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "rfihub.com"
+   ]
+  }
+ },
+ {
+  "id": 61,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "rocketfuel.com"
+   ]
+  }
+ },
+ {
+  "id": 62,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "sizmek.com"
+   ]
+  }
+ },
+ {
+  "id": 63,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "serving-sys.com"
+   ]
+  }
+ },
+ {
+  "id": 64,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "eyeblaster.com"
+   ]
+  }
+ },
+ {
+  "id": 65,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "atdmt.com"
+   ]
+  }
+ },
+ {
+  "id": 66,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "flashtalking.com"
+   ]
+  }
+ },
+ {
+  "id": 67,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adroll.com"
+   ]
+  }
+ },
+ {
+  "id": 68,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "everesttech.net"
+   ]
+  }
+ },
+ {
+  "id": 69,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "mfadsrvr.com"
+   ]
+  }
+ },
+ {
+  "id": 70,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "simpli.fi"
+   ]
+  }
+ },
+ {
+  "id": 71,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "steelhousemedia.com"
+   ]
+  }
+ },
+ {
+  "id": 72,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "ctnsnet.com"
+   ]
+  }
+ },
+ {
+  "id": 73,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "sitescout.com"
+   ]
+  }
+ },
+ {
+  "id": 74,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "media6degrees.com"
+   ]
+  }
+ },
+ {
+  "id": 75,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "dstillery.com"
+   ]
+  }
+ },
+ {
+  "id": 76,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "conversantmedia.com"
+   ]
+  }
+ },
+ {
+  "id": 77,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "valueclick.com"
+   ]
+  }
+ },
+ {
+  "id": 78,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "tribalfusion.com"
+   ]
+  }
+ },
+ {
+  "id": 79,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "burstnet.com"
+   ]
+  }
+ },
+ {
+  "id": 80,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "fastclick.net"
+   ]
+  }
+ },
+ {
+  "id": 81,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "undertone.com"
+   ]
+  }
+ },
+ {
+  "id": 82,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "technoratimedia.com"
+   ]
+  }
+ },
+ {
+  "id": 83,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adgrx.com"
+   ]
+  }
+ },
+ {
+  "id": 84,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adspirit.de"
+   ]
+  }
+ },
+ {
+  "id": 85,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adup-tech.com"
+   ]
+  }
+ },
+ {
+  "id": 86,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adocean.pl"
+   ]
+  }
+ },
+ {
+  "id": 87,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adriver.ru"
+   ]
+  }
+ },
+ {
+  "id": 88,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adfox.ru"
+   ]
+  }
+ },
+ {
+  "id": 89,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "an.yandex.ru"
+   ]
+  }
+ },
+ {
+  "id": 90,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "yandexadexchange.net"
+   ]
+  }
+ },
+ {
+  "id": 91,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "taboola.com"
+   ]
+  }
+ },
+ {
+  "id": 92,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "outbrain.com"
+   ]
+  }
+ },
+ {
+  "id": 93,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "outbrainimg.com"
+   ]
+  }
+ },
+ {
+  "id": 94,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "zemanta.com"
+   ]
+  }
+ },
+ {
+  "id": 95,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "revcontent.com"
+   ]
+  }
+ },
+ {
+  "id": 96,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "mgid.com"
+   ]
+  }
+ },
+ {
+  "id": 97,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adskeeper.com"
+   ]
+  }
+ },
+ {
+  "id": 98,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "plista.com"
+   ]
+  }
+ },
+ {
+  "id": 99,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "ligatus.com"
+   ]
+  }
+ },
+ {
+  "id": 100,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "zergnet.com"
+   ]
+  }
+ },
+ {
+  "id": 101,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "lockerdome.com"
+   ]
+  }
+ },
+ {
+  "id": 102,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adblade.com"
+   ]
+  }
+ },
+ {
+  "id": 103,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "spotxchange.com"
+   ]
+  }
+ },
+ {
+  "id": 104,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "spotx.tv"
+   ]
+  }
+ },
+ {
+  "id": 105,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "springserve.com"
+   ]
+  }
+ },
+ {
+  "id": 106,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "teads.tv"
+   ]
+  }
+ },
+ {
+  "id": 107,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "lkqd.net"
+   ]
+  }
+ },
+ {
+  "id": 108,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "tremorhub.com"
+   ]
+  }
+ },
+ {
+  "id": 109,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "telaria.com"
+   ]
+  }
+ },
+ {
+  "id": 110,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "freewheel.tv"
+   ]
+  }
+ },
+ {
+  "id": 111,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "fwmrm.net"
+   ]
+  }
+ },
+ {
+  "id": 112,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "stickyadstv.com"
+   ]
+  }
+ },
+ {
+  "id": 113,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "innovid.com"
+   ]
+  }
+ },
+ {
+  "id": 114,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "unrulymedia.com"
+   ]
+  }
+ },
+ {
+  "id": 115,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "connatix.com"
+   ]
+  }
+ },
+ {
+  "id": 116,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "primis.tech"
+   ]
+  }
+ },
+ {
+  "id": 117,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "vidoomy.com"
+   ]
+  }
+ },
+ {
+  "id": 118,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "aniview.com"
+   ]
+  }
+ },
+ {
+  "id": 119,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "smartclip.net"
+   ]
+  }
+ },
+ {
+  "id": 120,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "sekindo.com"
+   ]
+  }
+ },
+ {
+  "id": 121,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "vdo.ai"
+   ]
+  }
+ },
+ {
+  "id": 122,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "mediavine.com"
+   ]
+  }
+ },
+ {
+  "id": 123,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adthrive.com"
+   ]
+  }
+ },
+ {
+  "id": 124,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adpushup.com"
+   ]
+  }
+ },
+ {
+  "id": 125,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adrecover.com"
+   ]
+  }
+ },
+ {
+  "id": 126,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "zedo.com"
+   ]
+  }
+ },
+ {
+  "id": 127,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adbutler.com"
+   ]
+  }
+ },
+ {
+  "id": 128,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adzerk.net"
+   ]
+  }
+ },
+ {
+  "id": 129,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adspeed.com"
+   ]
+  }
+ },
+ {
+  "id": 130,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "infolinks.com"
+   ]
+  }
+ },
+ {
+  "id": 131,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "chitika.com"
+   ]
+  }
+ },
+ {
+  "id": 132,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "kontera.com"
+   ]
+  }
+ },
+ {
+  "id": 133,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "vibrantmedia.com"
+   ]
+  }
+ },
+ {
+  "id": 134,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "kiosked.com"
+   ]
+  }
+ },
+ {
+  "id": 135,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "gscontxt.net"
+   ]
+  }
+ },
+ {
+  "id": 136,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "grapeshot.co.uk"
+   ]
+  }
+ },
+ {
+  "id": 137,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "moatads.com"
+   ]
+  }
+ },
+ {
+  "id": 138,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adsafeprotected.com"
+   ]
+  }
+ },
+ {
+  "id": 139,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "doubleverify.com"
+   ]
+  }
+ },
+ {
+  "id": 140,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adlooxtracking.com"
+   ]
+  }
+ },
+ {
+  "id": 141,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adrta.com"
+   ]
+  }
+ },
+ {
+  "id": 142,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adsco.re"
+   ]
+  }
+ },
+ {
+  "id": 143,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "popads.net"
+   ]
+  }
+ },
+ {
+  "id": 144,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "popcash.net"
+   ]
+  }
+ },
+ {
+  "id": 145,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "propellerads.com"
+   ]
+  }
+ },
+ {
+  "id": 146,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "exoclick.com"
+   ]
+  }
+ },
+ {
+  "id": 147,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "exosrv.com"
+   ]
+  }
+ },
+ {
+  "id": 148,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "juicyads.com"
+   ]
+  }
+ },
+ {
+  "id": 149,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "trafficjunky.net"
+   ]
+  }
+ },
+ {
+  "id": 150,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "trafficstars.com"
+   ]
+  }
+ },
+ {
+  "id": 151,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "hilltopads.net"
+   ]
+  }
+ },
+ {
+  "id": 152,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "clickadu.com"
+   ]
+  }
+ },
+ {
+  "id": 153,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "onclickads.net"
+   ]
+  }
+ },
+ {
+  "id": 154,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adcash.com"
+   ]
+  }
+ },
+ {
+  "id": 155,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adsterra.com"
+   ]
+  }
+ },
+ {
+  "id": 156,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "bidvertiser.com"
+   ]
+  }
+ },
+ {
+  "id": 157,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "clicksor.com"
+   ]
+  }
+ },
+ {
+  "id": 158,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adversal.com"
+   ]
+  }
+ },
+ {
+  "id": 159,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adsupply.com"
+   ]
+  }
+ },
+ {
+  "id": 160,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "admedia.com"
+   ]
+  }
+ },
+ {
+  "id": 161,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adnium.com"
+   ]
+  }
+ },
+ {
+  "id": 162,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adhigh.net"
+   ]
+  }
+ },
+ {
+  "id": 163,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "a-ads.com"
+   ]
+  }
+ },
+ {
+  "id": 164,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "coinzilla.com"
+   ]
+  }
+ },
+ {
+  "id": 165,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "bitmedia.io"
+   ]
+  }
+ },
+ {
+  "id": 166,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "buysellads.com"
+   ]
+  }
+ },
+ {
+  "id": 167,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "carbonads.net"
+   ]
+  }
+ },
+ {
+  "id": 168,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adbrite.com"
+   ]
+  }
+ },
+ {
+  "id": 169,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adengage.com"
+   ]
+  }
+ },
+ {
+  "id": 170,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adotmob.com"
+   ]
+  }
+ },
+ {
+  "id": 171,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adsnative.com"
+   ]
+  }
+ },
+ {
+  "id": 172,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "admanmedia.com"
+   ]
+  }
+ },
+ {
+  "id": 173,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "brealtime.com"
+   ]
+  }
+ },
+ {
+  "id": 174,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "nexac.com"
+   ]
+  }
+ },
+ {
+  "id": 175,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adcolony.com"
+   ]
+  }
+ },
+ {
+  "id": 176,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "inmobi.com"
+   ]
+  }
+ },
+ {
+  "id": 177,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "smaato.net"
+   ]
+  }
+ },
+ {
+  "id": 178,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "mopub.com"
+   ]
+  }
+ },
+ {
+  "id": 179,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "applovin.com"
+   ]
+  }
+ },
+ {
+  "id": 180,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "vungle.com"
+   ]
+  }
+ },
+ {
+  "id": 181,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "chartboost.com"
+   ]
+  }
+ },
+ {
+  "id": 182,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "startappservice.com"
+   ]
+  }
+ },
+ {
+  "id": 183,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "i-mobile.co.jp"
+   ]
+  }
+ },
+ {
+  "id": 184,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "microad.jp"
+   ]
+  }
+ },
+ {
+  "id": 185,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "smartnews-ads.com"
+   ]
+  }
+ },
+ {
+  "id": 186,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "popin.cc"
+   ]
+  }
+ },
+ {
+  "id": 187,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "pangle.io"
+   ]
+  }
+ },
+ {
+  "id": 188,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "servenobid.com"
+   ]
+  }
+ },
+ {
+  "id": 189,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "adnuntius.com"
+   ]
+  }
+ },
+ {
+  "id": 190,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "yieldlove-ad-serving.net"
+   ]
+  }
+ },
+ {
+  "id": 191,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "pub.network"
+   ]
+  }
+ },
+ {
+  "id": 192,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "domainType": "thirdParty",
+   "excludedResourceTypes": [
+    "main_frame"
+   ],
+   "requestDomains": [
+    "nitropay.com"
+   ]
+  }
+ }
+]

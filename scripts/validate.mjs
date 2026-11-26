@@ -21,6 +21,18 @@ try {
 }
 if (manifest.manifest_version !== 3) fail("manifest_version must be 3");
 
+// 1b. Cross-browser: Chrome uses background.service_worker, Firefox uses
+// background.scripts; both must point at the same file. Firefox needs a gecko id
+// and 128+ (scripting world "MAIN").
+const { service_worker: sw, scripts: bgScripts } = manifest.background;
+if (!sw) fail("background.service_worker missing (Chrome)");
+if (!(bgScripts?.length === 1 && bgScripts[0] === sw)) fail(`background.scripts must be ["${sw}"] (Firefox)`);
+const gecko = manifest.browser_specific_settings?.gecko;
+if (!gecko?.id) fail("browser_specific_settings.gecko.id missing (Firefox)");
+if (!(parseInt(gecko?.strict_min_version, 10) >= 128)) fail("gecko.strict_min_version must be >= 128.0");
+if (!gecko?.data_collection_permissions) fail("gecko.data_collection_permissions missing (required by AMO)");
+if (sw && bgScripts && gecko?.id) ok("Chrome + Firefox background and gecko settings");
+
 // 2. Every referenced file exists
 const bg = read("background.js");
 const popupJs = read("popup/popup.js");

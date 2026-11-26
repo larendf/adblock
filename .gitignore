@@ -1,0 +1,4 @@
+# Chrome writes its indexed rulesets into the unpacked folder
+_metadata/
+# web-ext build output
+web-ext-artifacts/

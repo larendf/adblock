@@ -37,6 +37,22 @@ async function render() {
   $("yt").textContent = fmt(s.ytSkips);
 }
 
+// Firefox treats host permissions as optional: users can decline or revoke
+// them, which silently stops cosmetic and YouTube blocking. Offer to re-grant.
+const ALL_SITES = { origins: ["<all_urls>"] };
+
+async function renderAccess() {
+  const has = await chrome.permissions.contains(ALL_SITES).catch(() => true);
+  $("access").hidden = has;
+}
+
+$("accessBtn").addEventListener("click", async () => {
+  // Must be called directly from the click (user gesture), before any await.
+  const granted = await chrome.permissions.request(ALL_SITES).catch(() => false);
+  if (granted) window.close();
+  else await renderAccess();
+});
+
 $("enabled").addEventListener("change", async (e) => {
   await chrome.runtime.sendMessage({ type: "setEnabled", value: e.target.checked });
   await render();
@@ -57,5 +73,5 @@ $("reloadBtn").addEventListener("click", () => {
 (async () => {
   [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
   host = tab ? hostOf(tab.url) : null;
-  await render();
+  await Promise.all([render(), renderAccess()]);
 })();

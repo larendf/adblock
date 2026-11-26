@@ -4,6 +4,13 @@
   "version": "1.0.0",
   "description": "Blocks ads, trackers and YouTube ads. One-click on/off, per-site pause, Alt+Shift+A shortcut.",
   "minimum_chrome_version": "111",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "simple-ad-blocker@extension",
+      "strict_min_version": "128.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  },
   "permissions": [
     "declarativeNetRequest",
     "declarativeNetRequestFeedback",
@@ -13,7 +20,8 @@
   ],
   "host_permissions": ["<all_urls>"],
   "background": {
-    "service_worker": "background.js"
+    "service_worker": "background.js",
+    "scripts": ["background.js"]
   },
   "action": {
     "default_title": "Simple Ad Blocker",

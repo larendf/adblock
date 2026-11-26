@@ -72,6 +72,10 @@ body {
 .switch input:checked + .track .thumb { transform: translateX(24px); }
 .switch input:focus-visible + .track { outline: 2px solid var(--fg); outline-offset: 2px; }
 
+.access { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.access p { margin: 0 0 8px; color: var(--warn); font-weight: 600; }
+.access button { background: var(--warn); color: #fff; }
+
 .site { padding: 12px 0; border-bottom: 1px solid var(--line); }
 .host {
   font-weight: 600;

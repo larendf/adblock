@@ -1,5 +1,9 @@
-// Service worker: global toggle, per-site allowlist, shortcut, badge/icon, stats.
+// Background: global toggle, per-site allowlist, shortcut, badge/icon, stats.
+// Runs as a service worker in Chrome and as an event page in Firefox (the
+// manifest declares both; each browser uses the key it supports).
 "use strict";
+
+const IS_FIREFOX = chrome.runtime.getURL("").startsWith("moz-extension:");
 
 const RULESETS = ["ads", "trackers"];
 // Allowlist rules MUST outrank every static block rule (those use priority 1).
@@ -136,8 +140,18 @@ async function syncStats() {
 }
 
 async function pageBlockedCount(tabId) {
-  // With declarativeNetRequestFeedback, getBadgeText returns the real per-tab
-  // action count (no quota).
+  if (IS_FIREFOX) {
+    // Firefox's getBadgeText doesn't report the action count, so count this
+    // tab's matches directly (quota-limited, hence the null fallback).
+    try {
+      const { rulesMatchedInfo } = await chrome.declarativeNetRequest.getMatchedRules({ tabId });
+      return rulesMatchedInfo.filter((m) => RULESETS.includes(m.rule.rulesetId)).length;
+    } catch {
+      return null;
+    }
+  }
+  // Chrome: with declarativeNetRequestFeedback, getBadgeText returns the real
+  // per-tab action count (no quota).
   try {
     const text = await chrome.action.getBadgeText({ tabId });
     const n = parseInt(text, 10);
@@ -148,13 +162,21 @@ async function pageBlockedCount(tabId) {
 }
 
 async function init() {
-  await chrome.declarativeNetRequest.setExtensionActionOptions({ displayActionCountAsBadgeText: true });
+  try {
+    await chrome.declarativeNetRequest.setExtensionActionOptions({ displayActionCountAsBadgeText: true });
+  } catch (e) {
+    // Not supported in every Firefox version; the popup still shows the count.
+    console.warn("displayActionCountAsBadgeText unavailable", e);
+  }
   await chrome.alarms.create(STATS_ALARM, { periodInMinutes: STATS_PERIOD_MIN });
   await applyState();
 }
 
 chrome.runtime.onInstalled.addListener(init);
 chrome.runtime.onStartup.addListener(init);
+// Firefox lets users grant/revoke site access at any time; re-register content
+// scripts when it changes so they start working without a browser restart.
+chrome.permissions.onAdded.addListener(applyState);
 
 chrome.alarms.onAlarm.addListener((a) => {
   if (a.name === STATS_ALARM) syncStats();
